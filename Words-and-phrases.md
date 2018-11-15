@@ -27,4 +27,5 @@
 |fail over|failover|
 |filesystem|file system|
 
-### filesystem|file system
+### filesystem
+Instead, use `file system`
