@@ -1,3 +1,5 @@
+|Don't|Do|Here's why
+|---|---|---|
 |Availability Zone|availability zone|
 |DataDog|Datadog|
 |DevOps|devops|
